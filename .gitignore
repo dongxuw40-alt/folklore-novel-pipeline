@@ -1,0 +1,24 @@
+# 密钥与本地环境配置（严禁提交）
+.env
+.env.*
+!.env.example
+!references/env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地创作产出与临时文件
+stories/
+my_novels/
+prompts_export/
+run_meta.json
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
